@@ -7,6 +7,6 @@ workflows:
       app_store_connect: "KardexVault"
     scripts:
       - name: 下载IPA
-        script: wget https://github.com/EmulateHYY/kardexIPA/releases/download/v1.0.0_2/kardexVault_1.0.0_2.ipa -O KardexVault_1.0.0_2.ipa
+        script: wget https://github.com/EmulateHYY/kardexIPA/releases/download/v1.0.1/kardexVault_1.0.1_1.ipa -O KardexVault_1.0.1_1.ipa
       - name: 上传IPA到ASC（带回执日志）
-        script: app-store-connect publish --path KardexVault_1.0.0_2.ipa
+        script: app-store-connect publish --path KardexVault_1.0.1_1.ipa
